@@ -45,3 +45,9 @@ flutter run -d web-server --web-hostname 0.0.0.0 --web-port 9090
 - Flutter web development on `:9090` with the FastAPI backend on `:9999`.
 - Development-only CORS for Flutter web requests.
 - GitHub Actions samples for backend checks, Flutter analysis/tests, and Android, iOS, macOS, Windows, and web builds.
+
+## Continuous integration
+
+Changes to the Python backend or its dependencies run a FastAPI import check. Flutter changes run analysis, tests, and builds for all five platforms. Pull requests skip artifact uploads. Pushes to `main` that run the Flutter workflow publish the builds.
+
+To package a backend-only change with the web app, select **Actions → Flutter builds → Run workflow**.
